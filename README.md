@@ -1,6 +1,6 @@
 # Apresentação Institucional — Esperto Sistemas
 
-Apresentação construída em HTML, CSS e JavaScript, com 13 slides responsivos no formato 16:9.
+Apresentação construída em HTML, CSS e JavaScript, com 12 slides responsivos no formato 16:9.
 
 Os textos, blocos, linhas, fundos, cartões, molduras e composições foram programados em HTML/CSS. As imagens em `assets/` são apenas recursos gráficos originais: logotipos, capturas de tela, protótipo e a fotografia de fundo da capa.
 
