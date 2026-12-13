@@ -770,7 +770,7 @@ button {
 /* Signals */
 .signals-slide ol {
   width: 76.8cqw;
-  margin: 2.1cqw 0 0 0.78cqw;
+  margin: 1.4cqw 0 0 0.78cqw;
   padding: 0;
   list-style: none;
 }
@@ -779,7 +779,7 @@ button {
   position: relative;
   display: flex;
   align-items: center;
-  min-height: 5.15cqw;
+  min-height: 4.5cqw;
   padding: 0 0 0.1cqw 6cqw;
   font-size: 1.92cqw;
 }
@@ -806,13 +806,11 @@ button {
 }
 
 .signals-callout {
-  position: absolute;
-  right: 9.6cqw;
-  bottom: 7.8cqw;
+  display: block;
+  margin: 2.4cqw 0 0 6.9cqw;
   color: var(--blue-text);
   font-size: 1.76cqw;
-  line-height: 1.05;
-  text-align: right;
+  line-height: 1.2;
 }
 
 /* Closing */
